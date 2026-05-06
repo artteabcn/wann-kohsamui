@@ -1,0 +1,56 @@
+---
+import { useTranslations, type Locale } from "@/i18n/utils";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+
+// 0 = Sunday … 6 = Saturday
+const schedule: { key: string; hours: string | null }[] = [
+  { key: "monday", hours: null },
+  { key: "tuesday", hours: "18:00 – 00:00" },
+  { key: "wednesday", hours: "18:00 – 00:00" },
+  { key: "thursday", hours: "18:00 – 00:00" },
+  { key: "friday", hours: "18:00 – 00:00" },
+  { key: "saturday", hours: "18:00 – 00:00" },
+  { key: "sunday", hours: "18:00 – 00:00" },
+];
+
+// Asia/Bangkok current weekday
+const tz = "Asia/Bangkok";
+const fmt = new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: tz });
+const todayName = fmt.format(new Date()).toLowerCase();
+---
+
+<section class="container-narrow py-24">
+  <header class="text-center mb-12">
+    <p class="eyebrow mb-3">⌖</p>
+    <h2 class="display italic text-4xl md:text-5xl text-[var(--color-gold-soft)]">
+      {t("hours.title")}
+    </h2>
+  </header>
+
+  <div class="panel max-w-md mx-auto p-8">
+    <ul class="divide-y divide-[var(--color-line)]">
+      {schedule.map((d) => {
+        const isToday = d.key === todayName;
+        return (
+          <li class:list={[
+            "flex items-baseline justify-between py-3",
+            isToday && "text-[var(--color-gold)]"
+          ]}>
+            <span class="text-sm tracking-wider uppercase font-light">
+              {t(`hours.${d.key}`)}
+              {isToday && <span class="ml-2 text-[0.6rem] tracking-[0.3em]">·</span>}
+            </span>
+            <span class="font-display italic text-lg">
+              {d.hours ?? t("hours.closed")}
+            </span>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</section>

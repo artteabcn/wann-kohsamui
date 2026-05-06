@@ -1,0 +1,103 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "booking": "Reservations",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Koh Samui · Chaweng",
+    "tonight": "Tonight",
+    "title": "Wann",
+    "subtitle": "An intimate evening table — candlelight, slow plates, deep flavour.",
+    "cta": "Reserve a table",
+    "secondaryCta": "View hours"
+  },
+  "about": {
+    "title": "The room",
+    "pullquote": "Come hungry, stay late.",
+    "body": "Behind a quiet door on the main road of Chaweng, Wann opens after sundown. A handful of tables, low lamplight, and a kitchen that takes its time."
+  },
+  "hours": {
+    "title": "Hours",
+    "tonightLabel": "Tonight",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "openLabel": "Open this evening",
+    "closedLabel": "Closed today",
+    "openNow": "Open now",
+    "openSubline": "Service until midnight",
+    "openingTonight": "Opening tonight",
+    "openingSubline": "First seating at 18:00",
+    "closedSubline": "See the week below"
+  },
+  "reservation": {
+    "line": "A handful of tables. Reserve yours.",
+    "cta": "Reserve a table"
+  },
+  "menu": {
+    "title": "Menu",
+    "intro": "A short menu, written each season. Ask the room about tonight's additions.",
+    "comingSoon": "Full menu coming soon.",
+    "comingSoonSub": "We're finishing the season's edition. In the meantime, the kitchen will guide you through tonight's plates at the table.",
+    "cta": "Reserve to taste tonight"
+  },
+  "booking": {
+    "title": "Reserve a table",
+    "intro": "We confirm every booking by WhatsApp. The kitchen seats from 18:00.",
+    "meta": {
+      "title": "Reservation note",
+      "serviceLabel": "Service",
+      "serviceValue": "Tue – Sun · 18:00 – 00:00",
+      "confirmLabel": "Confirmation",
+      "confirmValue": "Replied on WhatsApp, usually within the hour.",
+      "directLabel": "Last-minute or larger party?",
+      "directValue": "Reach the room directly on WhatsApp."
+    },
+    "name": "Your name",
+    "phone": "Phone (with country code)",
+    "email": "Email (optional)",
+    "partySize": "Number of guests",
+    "date": "Date",
+    "time": "Time",
+    "notes": "Anything we should know? Allergies, occasion…",
+    "submit": "Request reservation",
+    "submitting": "Sending…",
+    "successTitle": "Thank you.",
+    "successBody": "Your request is in. We'll confirm by WhatsApp shortly.",
+    "errorTitle": "Something went wrong.",
+    "errorBody": "Please try again, or message us directly on WhatsApp."
+  },
+  "validation": {
+    "name": "Please enter your name.",
+    "phone": "Please enter a valid phone number.",
+    "email": "Please enter a valid email.",
+    "partySize": "Party size must be between 1 and 20.",
+    "date": "Please choose a date.",
+    "time": "Please choose a time."
+  },
+  "contact": {
+    "title": "Find us",
+    "addressLabel": "Address",
+    "address": "Ban Chaweng, main road, Tambon Bo Put, Surat Thani 84320",
+    "whatsappLabel": "WhatsApp",
+    "directions": "Open in Google Maps",
+    "instagram": "Follow on Instagram"
+  },
+  "instagram": {
+    "title": "Latest from the room",
+    "follow": "@wann.kohsamui"
+  },
+  "footer": {
+    "tagline": "Wann · Koh Samui",
+    "rights": "All rights reserved.",
+    "addressShort": "Chaweng, Koh Samui",
+    "hoursShort": "Tue – Sun · 18:00 – Midnight"
+  }
+}
