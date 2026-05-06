@@ -9,7 +9,7 @@ pages_build_output_dir = "./dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "wann-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "029ebd20-d0eb-4519-959c-ebf671cd2d2b"
 migrations_dir = "./migrations"
 
 # Public, non-secret defaults. Secrets (META_WA_TOKEN, META_WA_PHONE_ID)
